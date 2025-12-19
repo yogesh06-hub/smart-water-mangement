@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Water Flow Management:</title>
+    <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Smart Water Flow Management</h1>
+        
+        <div class="form-container">
+            <h2>Add Connection</h2>
+            <div class="input-group">
+                <label for="from-node">From Node:</label>
+                <input type="text" id="from-node" placeholder="e.g., A">
+            </div>
+            <div class="input-group">
+                <label for="to-node">To Node:</label>
+                <input type="text" id="to-node" placeholder="e.g., B">
+            </div>
+            <div class="input-group">
+                <label for="weight">Weight:</label>
+                <input type="number" id="weight" placeholder="e.g., 5">
+            </div>
+            <button id="add-connection-btn">Add Connection</button>
+        </div>
+
+        <div class="form-container">
+            <h2>Find  Path</h2>
+            <div class="input-group">
+                <label for="start-node">Start Node:</label>
+                <input type="text" id="start-node" placeholder="e.g., A">
+            </div>
+            <div class="input-group">
+                <label for="end-node">End Node:</label>
+                <input type="text" id="end-node" placeholder="e.g., D">
+            </div>
+            <button id="find-path-btn">Find Shortest Path</button>
+        </div>
+
+        <div class="results">
+            <h2>Result</h2>
+            <div id="result-display"></div>
+        </div>
+
+        <button id="clear-graph-btn">Clear Graph</button>
+    </div>
+
+    <script src="static/script.js"></script>
+</body>
+</html>
